@@ -1,4 +1,4 @@
-# Installing Python
+# Installing Python and the necessary modules
 
 1. Install the newest python version: https://www.python.org/downloads/
 2. Install the following python modules: `tkinter`, `json`, `Image`, `ImageTk`, `psutil`
