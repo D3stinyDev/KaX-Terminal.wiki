@@ -1,1 +1,3 @@
-Welcome to the KaX-Terminal wiki!
+# Help
+
+Hello, you are currently viewing the KaX Terminal Documentation.
